@@ -8,6 +8,10 @@ class ConverterTests(unittest.TestCase):
         self.assertEqual(convert(2, "km", "m"), 2000)
         self.assertEqual(convert(250, "cm", "m"), 2.5)
 
+    def test_weight(self):
+        self.assertEqual(convert(10, "kg", "lb"), 22.0462)
+        self.assertEqual(convert(22.0462, "lb", "kg"), 10)
+
     def test_same_unit(self):
         self.assertEqual(convert(7, "m", "m"), 7)
 
