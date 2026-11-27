@@ -8,6 +8,8 @@ CONVERSIONS = {
     ("m", "km"): lambda x: x / 1000,
     ("m", "cm"): lambda x: x * 100,
     ("cm", "m"): lambda x: x / 100,
+    ("cm", "mm"): lambda x: x * 10,
+    ("mm", "cm"): lambda x: x / 10,
     ("c", "f"): lambda x: x * 9 / 5 + 32,
     ("f", "c"): lambda x: (x - 32) * 5 / 9,
     ("kg", "lb"): lambda x: x * 2.20462,
