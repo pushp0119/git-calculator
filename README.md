@@ -13,3 +13,5 @@ Length: km, m, cm, mm | Temperature: C, F | Weight: kg, lb
 python3 converter.py        # interactive converter
 python3 -m unittest -v      # run the tests
 ```
+
+Example: `2 km -> m` prints `2.0 km = 2000.0 m`.
