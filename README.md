@@ -5,7 +5,7 @@ practise a Git/GitHub workflow with feature branches and a merge conflict.
 
 ## Supported conversions
 
-Length: km, m, cm | Temperature: C, F
+Length: km, m, cm | Temperature: C, F | Weight: kg, lb
 
 ## Run
 

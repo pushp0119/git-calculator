@@ -1,6 +1,6 @@
 """Unit Converter - a small CLI tool built to practise Git branching and merging."""
 
-APP_VERSION = "1.1.0"
+APP_VERSION = "1.2.0"
 
 # Each entry: (from_unit, to_unit) -> conversion function
 CONVERSIONS = {
@@ -10,6 +10,8 @@ CONVERSIONS = {
     ("cm", "m"): lambda x: x / 100,
     ("c", "f"): lambda x: x * 9 / 5 + 32,
     ("f", "c"): lambda x: (x - 32) * 5 / 9,
+    ("kg", "lb"): lambda x: x * 2.20462,
+    ("lb", "kg"): lambda x: x / 2.20462,
 }
 
 
