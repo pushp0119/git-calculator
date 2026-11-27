@@ -1,0 +1,15 @@
+# Unit Converter
+
+Command-line unit converter written in Python. The repository is used to
+practise a Git/GitHub workflow with feature branches and a merge conflict.
+
+## Supported conversions
+
+Length: km, m, cm
+
+## Run
+
+```bash
+python3 converter.py        # interactive converter
+python3 -m unittest -v      # run the tests
+```

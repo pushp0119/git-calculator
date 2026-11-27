@@ -1,0 +1,20 @@
+import unittest
+
+from converter import convert
+
+
+class ConverterTests(unittest.TestCase):
+    def test_length(self):
+        self.assertEqual(convert(2, "km", "m"), 2000)
+        self.assertEqual(convert(250, "cm", "m"), 2.5)
+
+    def test_same_unit(self):
+        self.assertEqual(convert(7, "m", "m"), 7)
+
+    def test_unknown_pair(self):
+        with self.assertRaises(KeyError):
+            convert(1, "km", "kg")
+
+
+if __name__ == "__main__":
+    unittest.main()
